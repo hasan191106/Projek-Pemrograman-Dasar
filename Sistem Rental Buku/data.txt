@@ -1,0 +1,11 @@
+[BOOKS]
+1|Pemrograman Dasar C++|Budi Santoso|5|75000
+2|Algoritma dan Struktur Data|Siti Aminah|3|90000
+
+[MEMBERS]
+1|Andi|08123456789
+2|Rina|082233445566
+
+[RENTALS]
+1|1|1|01-11-2025|1
+2|2|2|02-11-2025|0

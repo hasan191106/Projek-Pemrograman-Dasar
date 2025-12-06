@@ -1,0 +1,24 @@
+[BOOKS]
+2|KMTETI||1|500000
+3|Projek Pemrograman Dasar|Hasan, Althaf, Narendra|1|9e+06
+4|Pemrograman Dasar|Warsun Najib|1|1e+09
+5|Kalkulus Variabel Tunggal|Fikri Wastiko|1|500000
+6|Teori Vektor Matriks|Husni Rois Ali|1|750000
+7|Teknik Digital|Risanuri|1|5e+06
+8|Matematika Diskrit|Guntur Dharma Putra|1|1e+06
+9|Fisika Mekanika Klasik|Ataka Awwalur Rizki|1|6e+08
+10|Fisika Fluida Kalor & Gelombang|Rian Fatah Mochammad|1|1e+09
+
+[MEMBERS]
+1|Hasan|088216243282
+2|Jokowi|087555354657
+3|Althaf|081209179
+4|Narendra|0886372637
+
+[RENTALS]
+1|2|1|28-11-2025|1
+2|3|2|28-11-2025|1
+3|3|3|01-12-2025|1
+4|4|3|01-12-2025|1
+5|10|2|01-12-2025|1
+6|2|1|04-12-2025|1

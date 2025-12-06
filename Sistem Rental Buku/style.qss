@@ -1,0 +1,61 @@
+QMainWindow {
+    background: #f5f8fc;
+}
+
+/* Judul besar di Dashboard */
+#title {
+    font-size: 26px;
+    font-weight: bold;
+    color: #003366;
+}
+
+/* Subjudul "Data Buku", "Data Member", dst */
+#subtitle {
+    font-size: 20px;
+    font-weight: bold;
+    color: #003366;
+    padding-bottom: 8px;
+}
+
+/* Area tab ala SIMASTER */
+QTabWidget::pane {
+    border: 1px solid #B0B0B0;
+}
+
+QTabBar::tab {
+    background: #e0e6ef;
+    padding: 10px;
+    margin-right: 2px;
+}
+
+QTabBar::tab:selected {
+    background: #003366;
+    color: white;
+}
+
+/* Style umum semua QPushButton */
+QPushButton {
+    background: #e0e6ef;     /* abu muda */
+    color: #003366;          /* biru tua */
+    padding: 8px 16px;
+    border-radius: 5px;
+}
+
+/* Tombol utama (Tambah …) – dibikin biru pekat */
+QPushButton#primaryButton {
+    background: #003366;
+    color: white;
+}
+
+/* Tabel */
+QTableWidget {
+    background: white;
+    border: 1px solid #888;
+    color: #000000;
+}
+
+/* Header tabel */
+QHeaderView::section {
+    background: #333333;
+    color: #ffffff;
+}

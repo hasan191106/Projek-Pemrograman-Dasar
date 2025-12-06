@@ -1,0 +1,12 @@
+release/main.o
+release/mainwindow.o
+release/Book.o
+release/Member.o
+release/Rental.o
+release/BookRentalSystem.o
+release/BookDialog.o
+release/MemberDialog.o
+release/qrc_style.o
+release/moc_mainwindow.o
+release/moc_BookDialog.o
+release/moc_MemberDialog.o
