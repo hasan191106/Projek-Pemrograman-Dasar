@@ -11,7 +11,7 @@
 #include <QTableWidgetItem>
 #include <QMessageBox>
 #include <QDate>
-#include <QInputDialog>      // <--- TAMBAH INI
+#include <QInputDialog>      
 
 #include "BookDialog.h"
 #include "MemberDialog.h"
